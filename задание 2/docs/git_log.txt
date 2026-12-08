@@ -1,7 +1,23 @@
-﻿*   14f01e5 (HEAD -> main) Release задание 2
+﻿*   d90bcfc (HEAD -> main, tag: v1.0) Release UP02 (Темы 1-5, MyComponents v1.1.0.0, LearnTestApp v1.0)
 |\  
-| * 939ee6e (develop) Merge feature/tema-2-graphs into develop
+| *   69fe3c7 (develop) Merge feature/tema-5-learntest into develop
+| |\  
+| | * 23e07ea (feature/tema-5-learntest) Тема 5: обучающее и контролирующее приложение (тесты 6/6, отчёт, презентация)
+| |/  
+| *   3de35d5 Merge feature/tema-4-database into develop
+| |\  
+| | * 12d7325 (feature/tema-4-database) Тема 4: учёт успеваемости с SQL Server (DAL/BLL/UI, тесты 7/7, ER-диаграмма, отчёт)
+| |/  
+| *   9a29932 Merge feature/tema-3-components into develop
+| |\  
+| | * abc4a13 (feature/tema-3-components) Тема 3: библиотека MyComponents v1.1.0.0 (bindingRedirect, DemoApp, тесты 8/8, отчёт)
+| |/  
+| *   3f4371f Merge feature/tema-2-graphs into develop
+| |\  
+| | * 45c5d05 (feature/tema-2-graphs) Тема 2: кратчайшие пути в графе (Дейкстра + Мин-куча, Флойд, тесты 7/7, отчёт)
+| |/  
+| * b867982 Merge feature/tema-1-equipment into develop
 |/| 
-| * 454fdb9 (feature/tema-2-graphs) Тема2: алгоритмы Дейкстры и Флойда, визуализация и тесты
+| * 5634792 (feature/tema-1-equipment) Тема 1: задача о замене оборудования (ДП, UI, тесты 10/10, отчёт)
 |/  
-* 1835238 Тема2: модель графа, ТЗ и диаграмма компонентов
+* a640e72 Инициализация репозитория УП.02 (ПМ.02)
