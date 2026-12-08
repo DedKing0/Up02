@@ -1,0 +1,7 @@
+﻿*   c1a4ec1 (HEAD -> main, tag: v1.0) Release задание 5
+|\  
+| * 5ef792b (develop) Merge feature/tema-5-learntest into develop
+|/| 
+| * 8e92756 (feature/tema-5-learntest) Тема5: модули обучения/тестирования, тесты, отчёт и презентация
+|/  
+* a184892 Тема5: проектирование LearnTestApp, ТЗ и диаграммы
