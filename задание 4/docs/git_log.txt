@@ -1,0 +1,7 @@
+﻿*   d8cfe81 (HEAD -> main) Release задание 4
+|\  
+| * f57833b (develop) Merge feature/tema-4-database into develop
+|/| 
+| * b82a452 (feature/tema-4-database) Тема4: слои DAL/BLL, формы WinForms, тесты и слияние веток
+|/  
+* 433469b Тема4: ТЗ, ER-диаграмма и SQL-скрипт StudentsDb
