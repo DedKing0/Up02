@@ -1,0 +1,7 @@
+﻿*   fa0f1b3 (HEAD -> main) Release задание 1
+|\  
+| * f513bec (develop) Merge feature/tema-1-equipment into develop
+|/| 
+| * f4624fb (feature/tema-1-equipment) Тема1: реализация алгоритма ДП, UI и тестов
+|/  
+* 143dec5 Тема1: структура проекта, ТЗ и диаграмма компонентов
