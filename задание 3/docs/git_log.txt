@@ -1,0 +1,7 @@
+﻿*   31d0df0 (HEAD -> main) Release задание 3
+|\  
+| * d40994d (develop) Merge feature/tema-3-components into develop
+|/| 
+| * 3cc7109 (feature/tema-3-components) Тема3: интеграция в DemoApp, автотесты и отчёт
+|/  
+* 48e3e15 Тема3: библиотека MyComponents v1.0.0.0 и диаграмма классов
